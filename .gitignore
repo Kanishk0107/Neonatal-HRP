@@ -1,0 +1,8 @@
+node_modules
+.next
+data/approved
+artifacts
+__pycache__
+.venv
+.env*
+!.env.example
